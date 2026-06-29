@@ -1,0 +1,15 @@
+# Ignore downloaded FITS and NPZ data files
+data/
+
+# Ignore saved model weights and predictions
+outputs/
+
+# Ignore Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore virtual environments
+.venv/
+venv/
+env/
